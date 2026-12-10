@@ -9,6 +9,7 @@ export default defineConfig({
   integrations: [
     casoonPages({
       name: 'TypedLM',
+      casoon: { path: '/ki-automatisierung/', label: 'KI-Automatisierung' },
       description: 'Typed, testable LLM programs for Rust: typed contracts, validated answers, evaluation.',
       tagline: 'Typed, testable LLM programs in Rust',
       repo: 'casoon/typedlm',
